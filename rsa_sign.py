@@ -75,6 +75,6 @@ if __name__ == "__main__":
     # 4. Próba oszustwa - zmiana pliku
     print("\n--- TEST INTEGRALNOŚCI: Zmiana zawartości pliku ---")
     with open(TEST_FILE, "wb") as f:
-        f.write(b"ZMIENIONA zawartość dokumentu!")
+        f.write(b"ZMIENIONA zawartosc dokumentu!")
     
     verify_signature(TEST_FILE, TEST_FILE + ".sig", pub)
